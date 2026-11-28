@@ -1,88 +1,88 @@
 {
-  "date": "2026-11-28",
-  "fetched_at": "2026-11-28T08:18:30+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/11/28",
+  "date": "2026-11-29",
+  "fetched_at": "2026-11-29T07:04:36+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/11/29",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-11-26",
+  "mostread_date": "2026-11-27",
   "mostread": [
     {
       "rank": 1,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 14491,
+      "views": 14143,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 2,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 9222,
+      "views": 8587,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 3,
       "title": "한국교육방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 5671,
+      "views": 4857,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 4,
-      "title": "한준호 (정치인)",
-      "description": "대한민국의 국회의원(경기 고양시 을)",
-      "views": 5282,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
+      "title": "남경필",
+      "description": "대한민국의 정치인 출신 기업가",
+      "views": 4325,
+      "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EA%B2%BD%ED%95%84"
     },
     {
       "rank": 5,
       "title": "강금실",
       "description": "대한민국의 법조인",
-      "views": 4678,
+      "views": 3487,
       "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EA%B8%88%EC%8B%A4"
     },
     {
       "rank": 6,
-      "title": "욕망의 덫",
-      "description": "",
-      "views": 1583,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9A%95%EB%A7%9D%EC%9D%98_%EB%8D%AB"
+      "title": "박홍근 (정치인)",
+      "description": "대한민국의 정치인",
+      "views": 2690,
+      "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%ED%99%8D%EA%B7%BC_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
     },
     {
       "rank": 7,
-      "title": "서영교",
-      "description": "대한민국의 정치인",
-      "views": 1542,
-      "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%98%81%EA%B5%90"
+      "title": "한준호 (정치인)",
+      "description": "대한민국의 국회의원(경기 고양시 을)",
+      "views": 2304,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
     },
     {
       "rank": 8,
-      "title": "강유정 (1975년)",
-      "description": "대한민국의 평론가 겸 이재명 대통령 대변인",
-      "views": 1400,
-      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EC%9C%A0%EC%A0%95_(1975%EB%85%84)"
+      "title": "김혜자",
+      "description": "대한민국의 배우",
+      "views": 2226,
+      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%ED%98%9C%EC%9E%90"
     },
     {
       "rank": 9,
-      "title": "이연향",
-      "description": "",
-      "views": 1371,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%97%B0%ED%96%A5"
+      "title": "지수 (가수)",
+      "description": "대한민국의 여자 가수",
+      "views": 2060,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EC%88%98_(%EA%B0%80%EC%88%98)"
     },
     {
       "rank": 10,
-      "title": "신민아",
-      "description": "대한민국의 배우, 모델",
-      "views": 1351,
-      "url": "https://ko.wikipedia.org/wiki/%EC%8B%A0%EB%AF%BC%EC%95%84"
+      "title": "최민희 (1960년)",
+      "description": "대한민국의 언론인, 정치인",
+      "views": 1875,
+      "url": "https://ko.wikipedia.org/wiki/%EC%B5%9C%EB%AF%BC%ED%9D%AC_(1960%EB%85%84)"
     }
   ],
   "image": {
-    "title": "File:Lower Manhattan from Jersey City November 2014 panorama 3.jpg",
-    "description": "Four-segment panorama of Lower Manhattan, New York City, as viewed from Exchange Place, Jersey City, New Jersey",
-    "artist": "King of Hearts",
-    "license": "CC BY-SA 3.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg/960px-Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "title": "File:Poplar Sunset Douar Chiker Morocco Nov25 A7CR 09360.jpg",
+    "description": "Black poplar (Populus nigra) glows as light of the setting sun floods the Daya Chiker polje (depression in limestone strata). Sheep are following their shepherd home. Bab Boudir, Taza Province, Fez-Meknes, Morocco",
+    "artist": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 4.0",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg/960px-Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "11월 17일, 대한민국 태안군 근흥면 서격열비도 인근에서 해광호 침몰 사고가 발생하였다.",
