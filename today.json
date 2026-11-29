@@ -1,88 +1,88 @@
 {
-  "date": "2026-11-29",
-  "fetched_at": "2026-11-29T07:04:36+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/11/29",
+  "date": "2026-11-30",
+  "fetched_at": "2026-11-30T07:05:13+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/11/30",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-11-27",
+  "mostread_date": "2026-11-28",
   "mostread": [
     {
       "rank": 1,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 14143,
+      "views": 13940,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 2,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 8587,
+      "views": 8576,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 3,
-      "title": "한국교육방송공사",
-      "description": "대한민국의 지상파 방송사",
-      "views": 4857,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
+      "title": "이해욱 (1968년)",
+      "description": "대한민국의 기업인, 대림산업 대표",
+      "views": 6282,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%95%B4%EC%9A%B1_(1968%EB%85%84)"
     },
     {
       "rank": 4,
-      "title": "남경필",
-      "description": "대한민국의 정치인 출신 기업가",
-      "views": 4325,
-      "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EA%B2%BD%ED%95%84"
+      "title": "DL그룹",
+      "description": "대한민국의 기업단체",
+      "views": 5816,
+      "url": "https://ko.wikipedia.org/wiki/DL%EA%B7%B8%EB%A3%B9"
     },
     {
       "rank": 5,
-      "title": "강금실",
-      "description": "대한민국의 법조인",
-      "views": 3487,
-      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EA%B8%88%EC%8B%A4"
+      "title": "한국교육방송공사",
+      "description": "대한민국의 지상파 방송사",
+      "views": 5418,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 6,
-      "title": "박홍근 (정치인)",
-      "description": "대한민국의 정치인",
-      "views": 2690,
-      "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%ED%99%8D%EA%B7%BC_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
+      "title": "강금실",
+      "description": "대한민국의 법조인",
+      "views": 3574,
+      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EA%B8%88%EC%8B%A4"
     },
     {
       "rank": 7,
-      "title": "한준호 (정치인)",
-      "description": "대한민국의 국회의원(경기 고양시 을)",
-      "views": 2304,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
+      "title": "남경필",
+      "description": "대한민국의 정치인 출신 기업가",
+      "views": 3444,
+      "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EA%B2%BD%ED%95%84"
     },
     {
       "rank": 8,
-      "title": "김혜자",
-      "description": "대한민국의 배우",
-      "views": 2226,
-      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%ED%98%9C%EC%9E%90"
+      "title": "문무왕",
+      "description": "신라 제30대 국왕 (626–681)",
+      "views": 2620,
+      "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95"
     },
     {
       "rank": 9,
-      "title": "지수 (가수)",
-      "description": "대한민국의 여자 가수",
-      "views": 2060,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A7%80%EC%88%98_(%EA%B0%80%EC%88%98)"
+      "title": "장나라",
+      "description": "대한민국의 배우, 가수",
+      "views": 2596,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%82%98%EB%9D%BC"
     },
     {
       "rank": 10,
-      "title": "최민희 (1960년)",
-      "description": "대한민국의 언론인, 정치인",
-      "views": 1875,
-      "url": "https://ko.wikipedia.org/wiki/%EC%B5%9C%EB%AF%BC%ED%9D%AC_(1960%EB%85%84)"
+      "title": "한국사능력검정시험",
+      "description": "한국사에 능력 검정 시험제도",
+      "views": 2078,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%82%AC%EB%8A%A5%EB%A0%A5%EA%B2%80%EC%A0%95%EC%8B%9C%ED%97%98"
     }
   ],
   "image": {
-    "title": "File:Poplar Sunset Douar Chiker Morocco Nov25 A7CR 09360.jpg",
-    "description": "Black poplar (Populus nigra) glows as light of the setting sun floods the Daya Chiker polje (depression in limestone strata). Sheep are following their shepherd home. Bab Boudir, Taza Province, Fez-Meknes, Morocco",
-    "artist": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
-    "license": "CC BY-SA 4.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg/960px-Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "title": "File:Oscar Wilde by Napoleon Sarony. Three-quarter-length photograph, seated.jpg",
+    "description": "Oscar Wilde by Napoleon Sarony, albumen print on card mount, sheet 30.6 x 18.4 cm, on mount 33 x 19 cm. Wilde died on this day in 1900.",
+    "artist": "Napoleon Sarony / Adam Cuerden",
+    "license": "Public domain",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated.jpg/960px-Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "11월 17일, 대한민국 태안군 근흥면 서격열비도 인근에서 해광호 침몰 사고가 발생하였다.",
