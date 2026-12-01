@@ -1,88 +1,88 @@
 {
-  "date": "2026-11-30",
-  "fetched_at": "2026-11-30T07:05:13+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/11/30",
+  "date": "2026-12-01",
+  "fetched_at": "2026-12-01T14:38:07+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/01",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-11-28",
+  "mostread_date": "2026-11-29",
   "mostread": [
     {
       "rank": 1,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 13940,
+      "views": 15663,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 2,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 8576,
+      "views": 9595,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 3,
-      "title": "이해욱 (1968년)",
-      "description": "대한민국의 기업인, 대림산업 대표",
-      "views": 6282,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%95%B4%EC%9A%B1_(1968%EB%85%84)"
-    },
-    {
-      "rank": 4,
-      "title": "DL그룹",
-      "description": "대한민국의 기업단체",
-      "views": 5816,
-      "url": "https://ko.wikipedia.org/wiki/DL%EA%B7%B8%EB%A3%B9"
-    },
-    {
-      "rank": 5,
-      "title": "한국교육방송공사",
-      "description": "대한민국의 지상파 방송사",
-      "views": 5418,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
-    },
-    {
-      "rank": 6,
-      "title": "강금실",
-      "description": "대한민국의 법조인",
-      "views": 3574,
-      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EA%B8%88%EC%8B%A4"
-    },
-    {
-      "rank": 7,
       "title": "남경필",
       "description": "대한민국의 정치인 출신 기업가",
-      "views": 3444,
+      "views": 7955,
       "url": "https://ko.wikipedia.org/wiki/%EB%82%A8%EA%B2%BD%ED%95%84"
     },
     {
+      "rank": 4,
+      "title": "한국교육방송공사",
+      "description": "대한민국의 지상파 방송사",
+      "views": 6775,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
+    },
+    {
+      "rank": 5,
+      "title": "이해욱 (1968년)",
+      "description": "대한민국의 기업인, 대림산업 대표",
+      "views": 4718,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%95%B4%EC%9A%B1_(1968%EB%85%84)"
+    },
+    {
+      "rank": 6,
+      "title": "네이트",
+      "description": "대한민국의 포털사이트",
+      "views": 4004,
+      "url": "https://ko.wikipedia.org/wiki/%EB%84%A4%EC%9D%B4%ED%8A%B8"
+    },
+    {
+      "rank": 7,
+      "title": "100일의 거짓말",
+      "description": "2026년 드라마",
+      "views": 3561,
+      "url": "https://ko.wikipedia.org/wiki/100%EC%9D%BC%EC%9D%98_%EA%B1%B0%EC%A7%93%EB%A7%90"
+    },
+    {
       "rank": 8,
-      "title": "문무왕",
-      "description": "신라 제30대 국왕 (626–681)",
-      "views": 2620,
-      "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95"
+      "title": "사랑이 온다 (드라마)",
+      "description": "",
+      "views": 3397,
+      "url": "https://ko.wikipedia.org/wiki/%EC%82%AC%EB%9E%91%EC%9D%B4_%EC%98%A8%EB%8B%A4_(%EB%93%9C%EB%9D%BC%EB%A7%88)"
     },
     {
       "rank": 9,
-      "title": "장나라",
-      "description": "대한민국의 배우, 가수",
-      "views": 2596,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%82%98%EB%9D%BC"
+      "title": "문무왕",
+      "description": "신라 제30대 국왕 (626–681)",
+      "views": 3184,
+      "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95"
     },
     {
       "rank": 10,
-      "title": "한국사능력검정시험",
-      "description": "한국사에 능력 검정 시험제도",
-      "views": 2078,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%82%AC%EB%8A%A5%EB%A0%A5%EA%B2%80%EC%A0%95%EC%8B%9C%ED%97%98"
+      "title": "비담",
+      "description": "신라 제 27대 선덕여왕 말기에 반란을 일으킨 귀족",
+      "views": 2919,
+      "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%8B%B4"
     }
   ],
   "image": {
-    "title": "File:Oscar Wilde by Napoleon Sarony. Three-quarter-length photograph, seated.jpg",
-    "description": "Oscar Wilde by Napoleon Sarony, albumen print on card mount, sheet 30.6 x 18.4 cm, on mount 33 x 19 cm. Wilde died on this day in 1900.",
-    "artist": "Napoleon Sarony / Adam Cuerden",
-    "license": "Public domain",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated.jpg/960px-Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "title": "File:Lago del Rey, Alemania, 2019-05-17, DD 53-57 PAN.jpg",
+    "description": "Königssee, Germany",
+    "artist": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Lago_del_Rey,_Alemania,_2019-05-17,_DD_53-57_PAN.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Lago_del_Rey%2C_Alemania%2C_2019-05-17%2C_DD_53-57_PAN.jpg/960px-Lago_del_Rey%2C_Alemania%2C_2019-05-17%2C_DD_53-57_PAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "11월 17일, 대한민국 태안군 근흥면 서격열비도 인근에서 해광호 침몰 사고가 발생하였다.",
