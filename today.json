@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-07",
-  "fetched_at": "2026-12-07T07:17:58+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/07",
+  "date": "2026-12-08",
+  "fetched_at": "2026-12-08T13:09:11+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/08",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-12-05",
+  "mostread_date": "2026-12-07",
   "mostread": [
     {
       "rank": 1,
-      "title": "문화방송",
-      "description": "대한민국의 지상파 방송사",
-      "views": 10631,
-      "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
+      "title": "한준호 (정치인)",
+      "description": "대한민국의 국회의원(경기 고양시 을)",
+      "views": 21219,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
     },
     {
       "rank": 2,
-      "title": "한준호 (정치인)",
-      "description": "대한민국의 국회의원(경기 고양시 을)",
-      "views": 10552,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
+      "title": "문화방송",
+      "description": "대한민국의 지상파 방송사",
+      "views": 16362,
+      "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 3,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 9702,
+      "views": 10927,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 4,
       "title": "한국교육방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 6628,
+      "views": 6462,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 5,
-      "title": "마이진 (트로트 가수)",
-      "description": "",
-      "views": 4051,
-      "url": "https://ko.wikipedia.org/wiki/%EB%A7%88%EC%9D%B4%EC%A7%84_(%ED%8A%B8%EB%A1%9C%ED%8A%B8_%EA%B0%80%EC%88%98)"
+      "title": "조진웅",
+      "description": "대한민국의 전 배우",
+      "views": 3941,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%A7%84%EC%9B%85"
     },
     {
       "rank": 6,
-      "title": "장나라",
-      "description": "대한민국의 배우, 가수",
-      "views": 3423,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%82%98%EB%9D%BC"
+      "title": "이문수 (배우)",
+      "description": "대한민국의 배우 (1949–2025)",
+      "views": 3537,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%AC%B8%EC%88%98_(%EB%B0%B0%EC%9A%B0)"
     },
     {
       "rank": 7,
-      "title": "설인귀",
-      "description": "",
-      "views": 3380,
-      "url": "https://ko.wikipedia.org/wiki/%EC%84%A4%EC%9D%B8%EA%B7%80"
+      "title": "이호재 (배우)",
+      "description": "대한민국의 배우 (1941–2026)",
+      "views": 2859,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%98%B8%EC%9E%AC_(%EB%B0%B0%EC%9A%B0)"
     },
     {
       "rank": 8,
-      "title": "연개소문",
-      "description": "고구려의 관료 (?–665)",
-      "views": 3292,
-      "url": "https://ko.wikipedia.org/wiki/%EC%97%B0%EA%B0%9C%EC%86%8C%EB%AC%B8"
+      "title": "비담",
+      "description": "신라 제 27대 선덕여왕 말기에 반란을 일으킨 귀족",
+      "views": 2732,
+      "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EB%8B%B4"
     },
     {
       "rank": 9,
-      "title": "박진영 (1994년)",
-      "description": "대한민국의 가수, 배우 (1994년 9월 22일)",
-      "views": 2912,
-      "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%A7%84%EC%98%81_(1994%EB%85%84)"
+      "title": "오대양 집단 자살 사건",
+      "description": "1987년 경기도 용인시 오대양 공예품 공장에서 발생한 집단 자살 사건",
+      "views": 2462,
+      "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EB%8C%80%EC%96%91_%EC%A7%91%EB%8B%A8_%EC%9E%90%EC%82%B4_%EC%82%AC%EA%B1%B4"
     },
     {
       "rank": 10,
-      "title": "박정수 (배우)",
-      "description": "대한민국의 배우",
-      "views": 2837,
-      "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%A0%95%EC%88%98_(%EB%B0%B0%EC%9A%B0)"
+      "title": "수현 (배우)",
+      "description": "대한민국의 여자 배우 (1985년 출생)",
+      "views": 2052,
+      "url": "https://ko.wikipedia.org/wiki/%EC%88%98%ED%98%84_(%EB%B0%B0%EC%9A%B0)"
     }
   ],
   "image": {
-    "title": "File:Panixersee (Lag da Pigniu) boven Andiast. 26-09-2025. (d.j.b.) 09.jpg",
-    "description": "Waterval boven de Panixersee (Lag da Pigniu) boven Andiast (Graubünden, Zwitserland).",
-    "artist": "Dominicus Johannes Bergsma.",
-    "license": "CC BY-SA 4.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Panixersee_(Lag_da_Pigniu)_boven_Andiast._26-09-2025._(d.j.b.)_09.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg/960px-Panixersee_%28Lag_da_Pigniu%29_boven_Andiast._26-09-2025._%28d.j.b.%29_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "title": "File:2014 Kłodzko, kościół Matki Bożej Różańcowej 32.JPG",
+    "description": "This stained-glass window from a church in Kłodzko depicts the Virgin Mary as the Immaculate Conception. Today is the Feast of the Immaculate Conception in the Latin Rite of the Catholic Church.",
+    "artist": "Jacek Halicki",
+    "license": "CC BY-SA 3.0 pl",
+    "file_page": "https://commons.wikimedia.org/wiki/File:2014_K%C5%82odzko,_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG/960px-2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "11월 29일, 스페인 총선에서 알베르토 누녜스 페이호(사진)가 이끄는 국민당이 스페인 의회에서 최다 의석을 차지했다.",
