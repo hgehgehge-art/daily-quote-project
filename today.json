@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-08",
-  "fetched_at": "2026-12-08T13:09:11+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/08",
+  "date": "2026-12-09",
+  "fetched_at": "2026-12-09T10:13:08+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/09",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
   "mostread_date": "2026-12-07",
   "mostread": [
@@ -77,12 +77,12 @@
     }
   ],
   "image": {
-    "title": "File:2014 Kłodzko, kościół Matki Bożej Różańcowej 32.JPG",
-    "description": "This stained-glass window from a church in Kłodzko depicts the Virgin Mary as the Immaculate Conception. Today is the Feast of the Immaculate Conception in the Latin Rite of the Catholic Church.",
-    "artist": "Jacek Halicki",
-    "license": "CC BY-SA 3.0 pl",
-    "file_page": "https://commons.wikimedia.org/wiki/File:2014_K%C5%82odzko,_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG/960px-2014_K%C5%82odzko%2C_ko%C5%9Bci%C3%B3%C5%82_Matki_Bo%C5%BCej_R%C3%B3%C5%BCa%C5%84cowej_32.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "title": "File:013 White-throated kingfisher in Keoladeo National Park Photo by Giles Laurent.jpg",
+    "description": "White-throated kingfisher (Halcyon smyrnensis) in Keoladeo National Park, India",
+    "artist": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "file_page": "https://commons.wikimedia.org/wiki/File:013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/960px-013_White-throated_kingfisher_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "11월 29일, 스페인 총선에서 알베르토 누녜스 페이호(사진)가 이끄는 국민당이 스페인 의회에서 최다 의석을 차지했다.",
