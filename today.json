@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-10",
-  "fetched_at": "2026-12-10T14:35:38+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/10",
+  "date": "2026-12-11",
+  "fetched_at": "2026-12-11T16:30:55+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/11",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-12-08",
+  "mostread_date": "2026-12-10",
   "mostread": [
     {
       "rank": 1,
       "title": "한준호 (정치인)",
       "description": "대한민국의 국회의원(경기 고양시 을)",
-      "views": 20449,
+      "views": 29355,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
     },
     {
       "rank": 2,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 14648,
+      "views": 16583,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 3,
-      "title": "한국방송공사",
-      "description": "대한민국의 지상파 방송사",
-      "views": 11152,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
+      "title": "조희대",
+      "description": "대한민국 제17대 대법원장",
+      "views": 13838,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
     },
     {
       "rank": 4,
-      "title": "조진웅",
-      "description": "대한민국의 전 배우",
-      "views": 6612,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%A7%84%EC%9B%85"
+      "title": "한국방송공사",
+      "description": "대한민국의 지상파 방송사",
+      "views": 11063,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 5,
-      "title": "한국교육방송공사",
-      "description": "대한민국의 지상파 방송사",
-      "views": 5935,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
+      "title": "홍창기",
+      "description": "대한민국의 남자 야구 선수",
+      "views": 6868,
+      "url": "https://ko.wikipedia.org/wiki/%ED%99%8D%EC%B0%BD%EA%B8%B0"
     },
     {
       "rank": 6,
-      "title": "정윤희",
-      "description": "",
-      "views": 4445,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%9C%A4%ED%9D%AC"
-    },
-    {
-      "rank": 7,
-      "title": "말레이시아 항공 370편 실종 사건",
-      "description": "2014년 말레이시아 항공기가 실종된 사건",
-      "views": 3112,
-      "url": "https://ko.wikipedia.org/wiki/%EB%A7%90%EB%A0%88%EC%9D%B4%EC%8B%9C%EC%95%84_%ED%95%AD%EA%B3%B5_370%ED%8E%B8_%EC%8B%A4%EC%A2%85_%EC%82%AC%EA%B1%B4"
-    },
-    {
-      "rank": 8,
       "title": "조창조",
       "description": "대한민국의 조직폭력배 (1938–2026)",
-      "views": 2434,
+      "views": 4604,
       "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%B0%BD%EC%A1%B0"
     },
     {
+      "rank": 7,
+      "title": "박진영 (1994년)",
+      "description": "대한민국의 가수, 배우 (1994년 9월 22일)",
+      "views": 3878,
+      "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%A7%84%EC%98%81_(1994%EB%85%84)"
+    },
+    {
+      "rank": 8,
+      "title": "한국교육방송공사",
+      "description": "대한민국의 지상파 방송사",
+      "views": 3840,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
+    },
+    {
       "rank": 9,
-      "title": "오대양 집단 자살 사건",
-      "description": "1987년 경기도 용인시 오대양 공예품 공장에서 발생한 집단 자살 사건",
-      "views": 2394,
-      "url": "https://ko.wikipedia.org/wiki/%EC%98%A4%EB%8C%80%EC%96%91_%EC%A7%91%EB%8B%A8_%EC%9E%90%EC%82%B4_%EC%82%AC%EA%B1%B4"
+      "title": "에펨코리아",
+      "description": "대한민국의 인터넷 커뮤니티",
+      "views": 3557,
+      "url": "https://ko.wikipedia.org/wiki/%EC%97%90%ED%8E%A8%EC%BD%94%EB%A6%AC%EC%95%84"
     },
     {
       "rank": 10,
-      "title": "박진영 (1994년)",
-      "description": "대한민국의 가수, 배우 (1994년 9월 22일)",
-      "views": 1902,
-      "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%A7%84%EC%98%81_(1994%EB%85%84)"
+      "title": "이종임",
+      "description": "",
+      "views": 3319,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%A2%85%EC%9E%84"
     }
   ],
   "image": {
-    "title": "File:Vegetables Tea Fields Nilgiris Nov25 A7CR 09820-4 HDR1.jpg",
-    "description": "Tea plantations carpet the hills of Ketti Valley, vegetable fields in the foreground, Nilgiris, Tamil Nadu, India",
-    "artist": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+    "title": "File:Ou-Line-Series701-N12.jpg",
+    "description": "JR East 701 series N12 electric multiple unit between Naijōshi and Kawabe on the Ōu Main Line, Japan",
+    "artist": "MaedaAkihiko",
     "license": "CC BY-SA 4.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Vegetables_Tea_Fields_Nilgiris_Nov25_A7CR_09820-4_HDR1.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Vegetables_Tea_Fields_Nilgiris_Nov25_A7CR_09820-4_HDR1.jpg/960px-Vegetables_Tea_Fields_Nilgiris_Nov25_A7CR_09820-4_HDR1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ou-Line-Series701-N12.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Ou-Line-Series701-N12.jpg/960px-Ou-Line-Series701-N12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
-    "11월 29일, 스페인 총선에서 알베르토 누녜스 페이호(사진)가 이끄는 국민당이 스페인 의회에서 최다 의석을 차지했다.",
+    "12월 10일, 대한민국 국회가 조희대(사진) 대법원장에 대한 탄핵소추안을 가결했다.",
+    "11월 29일, 스페인 총선에서 알베르토 누녜스 페이호가 이끄는 국민당이 스페인 의회에서 최다 의석을 차지했다.",
     "11월 17일, 대한민국 태안군 근흥면 서격열비도 인근에서 해광호 침몰 사고가 발생하였다.",
     "11월 12일, 엔비디아 최고경영자 젠슨 황이 중국 스파이의 포섭 대상이 되었다는 의혹과 불륜설이 제기되는 가운데 사임하였다.",
-    "11월 7일, 폴란드 크라쿠프의 중앙시장광장에서 총기 난사 사건이 일어나 최소한 6명이 사망하고 다른 16명이 부상을 당했다.",
-    "11월 5일, 2026년 미국 선거에서 민주당이 압승을 거두고 상하원 과반수 의석을 확보했다."
+    "11월 7일, 폴란드 크라쿠프의 중앙시장광장에서 총기 난사 사건이 일어나 최소한 6명이 사망하고 다른 16명이 부상을 당했다."
   ]
 }
