@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-11",
-  "fetched_at": "2026-12-11T16:30:55+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/11",
+  "date": "2026-12-12",
+  "fetched_at": "2026-12-12T16:32:03+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/12",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-12-10",
+  "mostread_date": "2026-12-11",
   "mostread": [
     {
       "rank": 1,
-      "title": "한준호 (정치인)",
-      "description": "대한민국의 국회의원(경기 고양시 을)",
-      "views": 29355,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
-    },
-    {
-      "rank": 2,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 16583,
+      "views": 13745,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
-      "rank": 3,
-      "title": "조희대",
-      "description": "대한민국 제17대 대법원장",
-      "views": 13838,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
-    },
-    {
-      "rank": 4,
+      "rank": 2,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 11063,
+      "views": 13038,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
+      "rank": 3,
+      "title": "한준호 (정치인)",
+      "description": "대한민국의 국회의원(경기 고양시 을)",
+      "views": 12986,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
+    },
+    {
+      "rank": 4,
+      "title": "강금실",
+      "description": "대한민국의 법조인",
+      "views": 9217,
+      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EA%B8%88%EC%8B%A4"
+    },
+    {
       "rank": 5,
-      "title": "홍창기",
-      "description": "대한민국의 남자 야구 선수",
-      "views": 6868,
-      "url": "https://ko.wikipedia.org/wiki/%ED%99%8D%EC%B0%BD%EA%B8%B0"
+      "title": "조희대",
+      "description": "대한민국 제17대 대법원장",
+      "views": 7380,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
     },
     {
       "rank": 6,
-      "title": "조창조",
-      "description": "대한민국의 조직폭력배 (1938–2026)",
-      "views": 4604,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%B0%BD%EC%A1%B0"
+      "title": "안귀령",
+      "description": "대한민국의 언론인, 정당인",
+      "views": 6503,
+      "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EA%B7%80%EB%A0%B9"
     },
     {
       "rank": 7,
-      "title": "박진영 (1994년)",
-      "description": "대한민국의 가수, 배우 (1994년 9월 22일)",
-      "views": 3878,
-      "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%A7%84%EC%98%81_(1994%EB%85%84)"
+      "title": "강유정 (1975년)",
+      "description": "대한민국의 평론가 겸 이재명 대통령 대변인",
+      "views": 6449,
+      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EC%9C%A0%EC%A0%95_(1975%EB%85%84)"
     },
     {
       "rank": 8,
-      "title": "한국교육방송공사",
-      "description": "대한민국의 지상파 방송사",
-      "views": 3840,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
-    },
-    {
-      "rank": 9,
       "title": "에펨코리아",
       "description": "대한민국의 인터넷 커뮤니티",
-      "views": 3557,
+      "views": 3611,
       "url": "https://ko.wikipedia.org/wiki/%EC%97%90%ED%8E%A8%EC%BD%94%EB%A6%AC%EC%95%84"
     },
     {
+      "rank": 9,
+      "title": "한국교육방송공사",
+      "description": "대한민국의 지상파 방송사",
+      "views": 3367,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
+    },
+    {
       "rank": 10,
-      "title": "이종임",
-      "description": "",
-      "views": 3319,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%A2%85%EC%9E%84"
+      "title": "박진영 (1994년)",
+      "description": "대한민국의 가수, 배우 (1994년 9월 22일)",
+      "views": 3171,
+      "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%A7%84%EC%98%81_(1994%EB%85%84)"
     }
   ],
   "image": {
-    "title": "File:Ou-Line-Series701-N12.jpg",
-    "description": "JR East 701 series N12 electric multiple unit between Naijōshi and Kawabe on the Ōu Main Line, Japan",
-    "artist": "MaedaAkihiko",
-    "license": "CC BY-SA 4.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Ou-Line-Series701-N12.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Ou-Line-Series701-N12.jpg/960px-Ou-Line-Series701-N12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "title": "File:Stargazer and Pegasus F43 in flight over Atlantic (KSC-20161212-PH LAL01 0009).jpg",
+    "description": "The Lockheed L-1011 TriStar Stargazer aircraft of Orbital ATK flying over the Atlantic Ocean offshore from Daytona Beach, Florida. The aircraft carries a Pegasus XL rocket with eight satellites of the Cyclone Global Navigation Satellite System.",
+    "artist": "NASA/Lori Losey",
+    "license": "Public domain",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Stargazer_and_Pegasus_F43_in_flight_over_Atlantic_(KSC-20161212-PH_LAL01_0009).jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Stargazer_and_Pegasus_F43_in_flight_over_Atlantic_%28KSC-20161212-PH_LAL01_0009%29.jpg/960px-Stargazer_and_Pegasus_F43_in_flight_over_Atlantic_%28KSC-20161212-PH_LAL01_0009%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "12월 10일, 대한민국 국회가 조희대(사진) 대법원장에 대한 탄핵소추안을 가결했다.",
