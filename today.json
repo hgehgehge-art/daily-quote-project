@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-15",
-  "fetched_at": "2026-12-15T20:54:32+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/15",
+  "date": "2026-12-16",
+  "fetched_at": "2026-12-16T16:19:16+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/16",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-12-14",
+  "mostread_date": "2026-12-15",
   "mostread": [
     {
       "rank": 1,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 15821,
+      "views": 15185,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 2,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 11520,
+      "views": 10904,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 3,
-      "title": "차정원",
-      "description": "",
-      "views": 8783,
-      "url": "https://ko.wikipedia.org/wiki/%EC%B0%A8%EC%A0%95%EC%9B%90"
-    },
-    {
-      "rank": 4,
       "title": "한준호 (정치인)",
       "description": "대한민국의 국회의원(경기 고양시 을)",
-      "views": 8130,
+      "views": 8645,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
     },
     {
-      "rank": 5,
-      "title": "한국교육방송공사",
-      "description": "대한민국의 지상파 방송사",
-      "views": 4661,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
-    },
-    {
-      "rank": 6,
-      "title": "조희대",
-      "description": "대한민국 제17대 대법원장",
-      "views": 4640,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
-    },
-    {
-      "rank": 7,
-      "title": "강유정 (1975년)",
-      "description": "대한민국의 평론가 겸 이재명 대통령 대변인",
-      "views": 3077,
-      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EC%9C%A0%EC%A0%95_(1975%EB%85%84)"
-    },
-    {
-      "rank": 8,
+      "rank": 4,
       "title": "에펨코리아",
       "description": "대한민국의 인터넷 커뮤니티",
-      "views": 2694,
+      "views": 7816,
       "url": "https://ko.wikipedia.org/wiki/%EC%97%90%ED%8E%A8%EC%BD%94%EB%A6%AC%EC%95%84"
     },
     {
-      "rank": 9,
-      "title": "범죄도시5",
+      "rank": 5,
+      "title": "차정원",
       "description": "",
-      "views": 2424,
-      "url": "https://ko.wikipedia.org/wiki/%EB%B2%94%EC%A3%84%EB%8F%84%EC%8B%9C5"
+      "views": 4597,
+      "url": "https://ko.wikipedia.org/wiki/%EC%B0%A8%EC%A0%95%EC%9B%90"
+    },
+    {
+      "rank": 6,
+      "title": "한국교육방송공사",
+      "description": "대한민국의 지상파 방송사",
+      "views": 4065,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
+    },
+    {
+      "rank": 7,
+      "title": "한효주",
+      "description": "대한민국의 배우",
+      "views": 3206,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%ED%9A%A8%EC%A3%BC"
+    },
+    {
+      "rank": 8,
+      "title": "조희대",
+      "description": "대한민국 제17대 대법원장",
+      "views": 2642,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
+    },
+    {
+      "rank": 9,
+      "title": "정대석",
+      "description": "",
+      "views": 2523,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EB%8C%80%EC%84%9D"
     },
     {
       "rank": 10,
       "title": "박진영 (1994년)",
       "description": "대한민국의 가수, 배우 (1994년 9월 22일)",
-      "views": 2312,
+      "views": 2318,
       "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%A7%84%EC%98%81_(1994%EB%85%84)"
     }
   ],
   "image": {
-    "title": "File:Ice tube.jpg",
-    "description": "Polar scientific diver in an ice well at a French scientific base in Antarctica.",
-    "artist": "Erwan AMICE",
-    "license": "CC BY 4.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Ice_tube.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ice_tube.jpg/960px-Ice_tube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "title": "File:Common tree snake (Dendrelaphis punctulatus) Daintree 4.jpg",
+    "description": "Common tree snake (Dendrelaphis punctulatus), Daintree River, Daintree Rainforest, Queensland, Australia",
+    "artist": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Common_tree_snake_(Dendrelaphis_punctulatus)_Daintree_4.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg/960px-Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "12월 10일, 대한민국 국회가 조희대(사진) 대법원장에 대한 탄핵소추안을 가결했다.",
