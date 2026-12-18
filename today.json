@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-18",
-  "fetched_at": "2026-12-18T04:37:32+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/18",
+  "date": "2026-12-19",
+  "fetched_at": "2026-12-19T04:36:10+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/19",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-12-16",
+  "mostread_date": "2026-12-17",
   "mostread": [
     {
       "rank": 1,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 15138,
+      "views": 15218,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 2,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 12789,
+      "views": 11164,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 3,
-      "title": "에펨코리아",
-      "description": "대한민국의 인터넷 커뮤니티",
-      "views": 6660,
-      "url": "https://ko.wikipedia.org/wiki/%EC%97%90%ED%8E%A8%EC%BD%94%EB%A6%AC%EC%95%84"
+      "title": "리치 (가수)",
+      "description": "",
+      "views": 7291,
+      "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%B9%98_(%EA%B0%80%EC%88%98)"
     },
     {
       "rank": 4,
-      "title": "한준호 (정치인)",
-      "description": "대한민국의 국회의원(경기 고양시 을)",
-      "views": 4496,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
+      "title": "장미자",
+      "description": "대한민국의 성우 출신 배우 (1941–2025)",
+      "views": 5400,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%AF%B8%EC%9E%90"
     },
     {
       "rank": 5,
-      "title": "한국교육방송공사",
-      "description": "대한민국의 지상파 방송사",
-      "views": 4340,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
+      "title": "한준호 (정치인)",
+      "description": "대한민국의 국회의원(경기 고양시 을)",
+      "views": 4176,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
     },
     {
       "rank": 6,
-      "title": "차정원",
-      "description": "",
-      "views": 3034,
-      "url": "https://ko.wikipedia.org/wiki/%EC%B0%A8%EC%A0%95%EC%9B%90"
+      "title": "전인화",
+      "description": "대한민국의 배우.",
+      "views": 3935,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%9D%B8%ED%99%94"
     },
     {
       "rank": 7,
-      "title": "김선근",
-      "description": "대한민국의 아나운서",
-      "views": 2695,
-      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%84%A0%EA%B7%BC"
+      "title": "박웅",
+      "description": "대한민국의 성우 겸 배우",
+      "views": 3926,
+      "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%9B%85"
     },
     {
       "rank": 8,
-      "title": "배두나",
-      "description": "대한민국의 배우",
-      "views": 2633,
-      "url": "https://ko.wikipedia.org/wiki/%EB%B0%B0%EB%91%90%EB%82%98"
+      "title": "한국교육방송공사",
+      "description": "대한민국의 지상파 방송사",
+      "views": 3878,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 9,
-      "title": "정대석",
-      "description": "",
-      "views": 2547,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EB%8C%80%EC%84%9D"
+      "title": "조희대",
+      "description": "대한민국 제17대 대법원장",
+      "views": 2832,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
     },
     {
       "rank": 10,
-      "title": "조희대",
-      "description": "대한민국 제17대 대법원장",
-      "views": 1969,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
+      "title": "김선근",
+      "description": "대한민국의 아나운서",
+      "views": 2659,
+      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%84%A0%EA%B7%BC"
     }
   ],
   "image": {
-    "title": "File:004 Chital in Keoladeo National Park Photo by Giles Laurent.jpg",
-    "description": "Chital (Axis axis) in Keoladeo National Park, India",
-    "artist": "Giles Laurent",
+    "title": "File:Watercock in Bhigwan August 2025 by Tisha Mukherjee 04.jpg",
+    "description": "Watercock (Gallicrex cinerea) male in Bhigwan, Maharashtra, India.",
+    "artist": "Tisha Mukherjee",
     "license": "CC BY-SA 4.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg/960px-004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "file_page": "https://commons.wikimedia.org/wiki/File:Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg/960px-Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "12월 17일, 대한민국의 민간 항공사인 아시아나항공이 대한항공에 인수, 합병되었다.",
