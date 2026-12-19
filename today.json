@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-19",
-  "fetched_at": "2026-12-19T04:36:10+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/19",
+  "date": "2026-12-20",
+  "fetched_at": "2026-12-20T04:01:44+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/20",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-12-17",
+  "mostread_date": "2026-12-18",
   "mostread": [
     {
       "rank": 1,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 15218,
+      "views": 13162,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 2,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 11164,
+      "views": 10247,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 3,
-      "title": "리치 (가수)",
-      "description": "",
-      "views": 7291,
-      "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%B9%98_(%EA%B0%80%EC%88%98)"
-    },
-    {
-      "rank": 4,
-      "title": "장미자",
-      "description": "대한민국의 성우 출신 배우 (1941–2025)",
-      "views": 5400,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%AF%B8%EC%9E%90"
-    },
-    {
-      "rank": 5,
-      "title": "한준호 (정치인)",
-      "description": "대한민국의 국회의원(경기 고양시 을)",
-      "views": 4176,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
-    },
-    {
-      "rank": 6,
-      "title": "전인화",
-      "description": "대한민국의 배우.",
-      "views": 3935,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%9D%B8%ED%99%94"
-    },
-    {
-      "rank": 7,
-      "title": "박웅",
-      "description": "대한민국의 성우 겸 배우",
-      "views": 3926,
-      "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%9B%85"
-    },
-    {
-      "rank": 8,
-      "title": "한국교육방송공사",
-      "description": "대한민국의 지상파 방송사",
-      "views": 3878,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
-    },
-    {
-      "rank": 9,
       "title": "조희대",
       "description": "대한민국 제17대 대법원장",
-      "views": 2832,
+      "views": 5742,
       "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
     },
     {
+      "rank": 4,
+      "title": "한국교육방송공사",
+      "description": "대한민국의 지상파 방송사",
+      "views": 3649,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
+    },
+    {
+      "rank": 5,
+      "title": "차정원",
+      "description": "",
+      "views": 3453,
+      "url": "https://ko.wikipedia.org/wiki/%EC%B0%A8%EC%A0%95%EC%9B%90"
+    },
+    {
+      "rank": 6,
+      "title": "한준호 (정치인)",
+      "description": "대한민국의 국회의원(경기 고양시 을)",
+      "views": 2582,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
+    },
+    {
+      "rank": 7,
+      "title": "스윗 소로우",
+      "description": "",
+      "views": 2497,
+      "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%EC%9C%97_%EC%86%8C%EB%A1%9C%EC%9A%B0"
+    },
+    {
+      "rank": 8,
+      "title": "전용기",
+      "description": "대한민국의 정치인",
+      "views": 2333,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%9A%A9%EA%B8%B0"
+    },
+    {
+      "rank": 9,
+      "title": "장미자",
+      "description": "대한민국의 성우 출신 배우 (1941–2025)",
+      "views": 2113,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%AF%B8%EC%9E%90"
+    },
+    {
       "rank": 10,
-      "title": "김선근",
-      "description": "대한민국의 아나운서",
-      "views": 2659,
-      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%84%A0%EA%B7%BC"
+      "title": "박웅",
+      "description": "대한민국의 성우 겸 배우",
+      "views": 2065,
+      "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%9B%85"
     }
   ],
   "image": {
-    "title": "File:Watercock in Bhigwan August 2025 by Tisha Mukherjee 04.jpg",
-    "description": "Watercock (Gallicrex cinerea) male in Bhigwan, Maharashtra, India.",
-    "artist": "Tisha Mukherjee",
+    "title": "File:Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532.jpg",
+    "description": "Laurel trees (Ocotea foetens) in the laurel forest “Fanal”, Madeira, Portugal",
+    "artist": "Dietmar Rabich",
     "license": "CC BY-SA 4.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg/960px-Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "file_page": "https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg/960px-Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "12월 17일, 대한민국의 민간 항공사인 아시아나항공이 대한항공에 인수, 합병되었다.",
