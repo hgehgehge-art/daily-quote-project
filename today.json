@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-20",
-  "fetched_at": "2026-12-20T04:01:44+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/20",
+  "date": "2026-12-21",
+  "fetched_at": "2026-12-21T04:10:11+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/21",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-12-18",
+  "mostread_date": "2026-12-19",
   "mostread": [
     {
       "rank": 1,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 13162,
+      "views": 12859,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 2,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 10247,
+      "views": 10293,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 3,
-      "title": "조희대",
-      "description": "대한민국 제17대 대법원장",
-      "views": 5742,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
+      "title": "당 태종",
+      "description": "당나라의 제2대 황제",
+      "views": 8930,
+      "url": "https://ko.wikipedia.org/wiki/%EB%8B%B9_%ED%83%9C%EC%A2%85"
     },
     {
       "rank": 4,
-      "title": "한국교육방송공사",
-      "description": "대한민국의 지상파 방송사",
-      "views": 3649,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
+      "title": "측천무후",
+      "description": "당 고종의 황후이자 무주의 여제",
+      "views": 8597,
+      "url": "https://ko.wikipedia.org/wiki/%EC%B8%A1%EC%B2%9C%EB%AC%B4%ED%9B%84"
     },
     {
       "rank": 5,
-      "title": "차정원",
-      "description": "",
-      "views": 3453,
-      "url": "https://ko.wikipedia.org/wiki/%EC%B0%A8%EC%A0%95%EC%9B%90"
+      "title": "당 고종",
+      "description": "당나라의 제3대 황제",
+      "views": 6637,
+      "url": "https://ko.wikipedia.org/wiki/%EB%8B%B9_%EA%B3%A0%EC%A2%85"
     },
     {
       "rank": 6,
-      "title": "한준호 (정치인)",
-      "description": "대한민국의 국회의원(경기 고양시 을)",
-      "views": 2582,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
+      "title": "조수미",
+      "description": "대한민국의 소프라노 성악가",
+      "views": 6190,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%88%98%EB%AF%B8"
     },
     {
       "rank": 7,
-      "title": "스윗 소로우",
-      "description": "",
-      "views": 2497,
-      "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%EC%9C%97_%EC%86%8C%EB%A1%9C%EC%9A%B0"
+      "title": "한국교육방송공사",
+      "description": "대한민국의 지상파 방송사",
+      "views": 3930,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 8,
-      "title": "전용기",
-      "description": "대한민국의 정치인",
-      "views": 2333,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A0%84%EC%9A%A9%EA%B8%B0"
+      "title": "강소라",
+      "description": "대한민국의 배우",
+      "views": 3574,
+      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EC%86%8C%EB%9D%BC"
     },
     {
       "rank": 9,
-      "title": "장미자",
-      "description": "대한민국의 성우 출신 배우 (1941–2025)",
-      "views": 2113,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%AF%B8%EC%9E%90"
+      "title": "조희대",
+      "description": "대한민국 제17대 대법원장",
+      "views": 3372,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
     },
     {
       "rank": 10,
-      "title": "박웅",
-      "description": "대한민국의 성우 겸 배우",
-      "views": 2065,
-      "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%EC%9B%85"
+      "title": "한준호 (정치인)",
+      "description": "대한민국의 국회의원(경기 고양시 을)",
+      "views": 2718,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%A4%80%ED%98%B8_(%EC%A0%95%EC%B9%98%EC%9D%B8)"
     }
   ],
   "image": {
-    "title": "File:Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532.jpg",
-    "description": "Laurel trees (Ocotea foetens) in the laurel forest “Fanal”, Madeira, Portugal",
-    "artist": "Dietmar Rabich",
+    "title": "File:Château de Brissac - Sud Est.jpg",
+    "description": "Château de Brissac seen from the southeast, Brissac-Quincé, Maine-et-Loire, France",
+    "artist": "JackyM59",
     "license": "CC BY-SA 4.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg/960px-Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "file_page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg/960px-Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "12월 17일, 대한민국의 민간 항공사인 아시아나항공이 대한항공에 인수, 합병되었다.",
