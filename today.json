@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-22",
-  "fetched_at": "2026-12-22T07:27:11+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/22",
+  "date": "2026-12-23",
+  "fetched_at": "2026-12-23T05:44:12+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/23",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-12-20",
+  "mostread_date": "2026-12-21",
   "mostread": [
     {
       "rank": 1,
-      "title": "한국방송공사",
-      "description": "대한민국의 지상파 방송사",
-      "views": 12174,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
-    },
-    {
-      "rank": 2,
-      "title": "측천무후",
-      "description": "당 고종의 황후이자 무주의 여제",
-      "views": 11852,
-      "url": "https://ko.wikipedia.org/wiki/%EC%B8%A1%EC%B2%9C%EB%AC%B4%ED%9B%84"
-    },
-    {
-      "rank": 3,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 11214,
+      "views": 12482,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
+      "rank": 2,
+      "title": "한국방송공사",
+      "description": "대한민국의 지상파 방송사",
+      "views": 11834,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
+    },
+    {
+      "rank": 3,
+      "title": "조희대",
+      "description": "대한민국 제17대 대법원장",
+      "views": 4949,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
+    },
+    {
       "rank": 4,
-      "title": "당 고종",
-      "description": "당나라의 제3대 황제",
-      "views": 8575,
-      "url": "https://ko.wikipedia.org/wiki/%EB%8B%B9_%EA%B3%A0%EC%A2%85"
+      "title": "측천무후",
+      "description": "당 고종의 황후이자 무주의 여제",
+      "views": 4870,
+      "url": "https://ko.wikipedia.org/wiki/%EC%B8%A1%EC%B2%9C%EB%AC%B4%ED%9B%84"
     },
     {
       "rank": 5,
-      "title": "당 태종",
-      "description": "당나라의 제2대 황제",
-      "views": 5418,
-      "url": "https://ko.wikipedia.org/wiki/%EB%8B%B9_%ED%83%9C%EC%A2%85"
+      "title": "대한민국",
+      "description": "동아시아의 국가",
+      "views": 4320,
+      "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
     },
     {
       "rank": 6,
       "title": "한국교육방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 4386,
+      "views": 4262,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 7,
-      "title": "김인문",
+      "title": "동지",
       "description": "",
-      "views": 4296,
-      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%9D%B8%EB%AC%B8"
+      "views": 3382,
+      "url": "https://ko.wikipedia.org/wiki/%EB%8F%99%EC%A7%80"
     },
     {
       "rank": 8,
-      "title": "장한나",
-      "description": "",
-      "views": 4215,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%ED%95%9C%EB%82%98"
+      "title": "당 고종",
+      "description": "당나라의 제3대 황제",
+      "views": 2732,
+      "url": "https://ko.wikipedia.org/wiki/%EB%8B%B9_%EA%B3%A0%EC%A2%85"
     },
     {
       "rank": 9,
-      "title": "문무왕",
-      "description": "신라 제30대 국왕 (626–681)",
-      "views": 3714,
-      "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%EB%AC%B4%EC%99%95"
+      "title": "김정주 (기업인)",
+      "description": "대한민국의 기업가, 넥슨 창업주 (1968–2022)",
+      "views": 2584,
+      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%A0%95%EC%A3%BC_(%EA%B8%B0%EC%97%85%EC%9D%B8)"
     },
     {
       "rank": 10,
-      "title": "강소라",
-      "description": "대한민국의 배우",
-      "views": 3572,
-      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EC%86%8C%EB%9D%BC"
+      "title": "장나라",
+      "description": "대한민국의 배우, 가수",
+      "views": 2509,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%82%98%EB%9D%BC"
     }
   ],
   "image": {
-    "title": "File:Barcelona - Farola Avenida Gaudi.jpg",
-    "description": "Street light (1909) designed by architect Pere Falqués i Urpí, Gaudí avenue - Barcelona",
-    "artist": "Selbymay",
-    "license": "CC BY-SA 3.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Farola_Avenida_Gaudi.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Barcelona_-_Farola_Avenida_Gaudi.jpg/960px-Barcelona_-_Farola_Avenida_Gaudi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "title": "File:Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04.jpg",
+    "description": "Hippeastrum houseplant. The delicate beauty of the flower buds. Focus stack of 14 photos.",
+    "artist": "Agnes Monkelbaan",
+    "license": "CC BY-SA 4.0",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Amaryllis_(Hippeastrum)_18-01-2025._(actm.)_04.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg/960px-Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "12월 17일, 대한민국의 민간 항공사인 아시아나항공이 대한항공에 인수, 합병되었다.",
