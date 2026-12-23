@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-23",
-  "fetched_at": "2026-12-23T05:44:12+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/23",
+  "date": "2026-12-24",
+  "fetched_at": "2026-12-24T05:29:47+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/24",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-12-21",
+  "mostread_date": "2026-12-22",
   "mostread": [
     {
       "rank": 1,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 12482,
+      "views": 13846,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 2,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 11834,
+      "views": 12438,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 3,
-      "title": "조희대",
-      "description": "대한민국 제17대 대법원장",
-      "views": 4949,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
-    },
-    {
-      "rank": 4,
-      "title": "측천무후",
-      "description": "당 고종의 황후이자 무주의 여제",
-      "views": 4870,
-      "url": "https://ko.wikipedia.org/wiki/%EC%B8%A1%EC%B2%9C%EB%AC%B4%ED%9B%84"
-    },
-    {
-      "rank": 5,
-      "title": "대한민국",
-      "description": "동아시아의 국가",
-      "views": 4320,
-      "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
-    },
-    {
-      "rank": 6,
       "title": "한국교육방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 4262,
+      "views": 8059,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
-      "rank": 7,
+      "rank": 4,
+      "title": "조희대",
+      "description": "대한민국 제17대 대법원장",
+      "views": 7895,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
+    },
+    {
+      "rank": 5,
       "title": "동지",
       "description": "",
-      "views": 3382,
+      "views": 5266,
       "url": "https://ko.wikipedia.org/wiki/%EB%8F%99%EC%A7%80"
     },
     {
+      "rank": 6,
+      "title": "장나라",
+      "description": "대한민국의 배우, 가수",
+      "views": 4762,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%82%98%EB%9D%BC"
+    },
+    {
+      "rank": 7,
+      "title": "정유미 (1983년)",
+      "description": "대한민국의 배우",
+      "views": 4132,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%9C%A0%EB%AF%B8_(1983%EB%85%84)"
+    },
+    {
       "rank": 8,
-      "title": "당 고종",
-      "description": "당나라의 제3대 황제",
-      "views": 2732,
-      "url": "https://ko.wikipedia.org/wiki/%EB%8B%B9_%EA%B3%A0%EC%A2%85"
+      "title": "에일리",
+      "description": "대한민국의 가수",
+      "views": 3944,
+      "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EC%9D%BC%EB%A6%AC"
     },
     {
       "rank": 9,
-      "title": "김정주 (기업인)",
-      "description": "대한민국의 기업가, 넥슨 창업주 (1968–2022)",
-      "views": 2584,
-      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%A0%95%EC%A3%BC_(%EA%B8%B0%EC%97%85%EC%9D%B8)"
+      "title": "정유미 (1984년)",
+      "description": "대한민국의 배우 (1984년)",
+      "views": 3800,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%9C%A0%EB%AF%B8_(1984%EB%85%84)"
     },
     {
       "rank": 10,
-      "title": "장나라",
-      "description": "대한민국의 배우, 가수",
-      "views": 2509,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%82%98%EB%9D%BC"
+      "title": "서영교",
+      "description": "대한민국의 정치인",
+      "views": 2238,
+      "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%98%81%EA%B5%90"
     }
   ],
   "image": {
-    "title": "File:Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04.jpg",
-    "description": "Hippeastrum houseplant. The delicate beauty of the flower buds. Focus stack of 14 photos.",
-    "artist": "Agnes Monkelbaan",
+    "title": "File:Phipps Conservatory winter 2015 Broderie Room.jpg",
+    "description": "The Broderie Room at the Phipps Conservatory and Botanical Gardens during the winter flower show of 2015",
+    "artist": "Dllu",
     "license": "CC BY-SA 4.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Amaryllis_(Hippeastrum)_18-01-2025._(actm.)_04.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg/960px-Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "file_page": "https://commons.wikimedia.org/wiki/File:Phipps_Conservatory_winter_2015_Broderie_Room.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Phipps_Conservatory_winter_2015_Broderie_Room.jpg/960px-Phipps_Conservatory_winter_2015_Broderie_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "12월 17일, 대한민국의 민간 항공사인 아시아나항공이 대한항공에 인수, 합병되었다.",
