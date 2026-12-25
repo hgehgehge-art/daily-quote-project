@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-25",
-  "fetched_at": "2026-12-25T05:30:38+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/25",
+  "date": "2026-12-26",
+  "fetched_at": "2026-12-26T05:27:52+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/26",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-12-23",
+  "mostread_date": "2026-12-24",
   "mostread": [
     {
       "rank": 1,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 17086,
+      "views": 14942,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 2,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 14283,
+      "views": 10758,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 3,
-      "title": "조희대",
-      "description": "대한민국 제17대 대법원장",
-      "views": 9777,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
-    },
-    {
-      "rank": 4,
       "title": "5·18 광주 민주화 운동",
       "description": "1980년 대한민국 전라남도 광주와 주변 지역에서 발생한 민주화 운동",
-      "views": 9557,
+      "views": 7734,
       "url": "https://ko.wikipedia.org/wiki/5%C2%B718_%EA%B4%91%EC%A3%BC_%EB%AF%BC%EC%A3%BC%ED%99%94_%EC%9A%B4%EB%8F%99"
     },
     {
+      "rank": 4,
+      "title": "조희대",
+      "description": "대한민국 제17대 대법원장",
+      "views": 6698,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
+    },
+    {
       "rank": 5,
-      "title": "한국교육방송공사",
-      "description": "대한민국의 지상파 방송사",
-      "views": 3536,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
+      "title": "용경빈",
+      "description": "",
+      "views": 3743,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9A%A9%EA%B2%BD%EB%B9%88"
     },
     {
       "rank": 6,
-      "title": "정유미 (1983년)",
-      "description": "대한민국의 배우",
-      "views": 3309,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%9C%A0%EB%AF%B8_(1983%EB%85%84)"
+      "title": "한국교육방송공사",
+      "description": "대한민국의 지상파 방송사",
+      "views": 3348,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 7,
-      "title": "정유미 (1984년)",
-      "description": "대한민국의 배우 (1984년)",
-      "views": 3300,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EC%9C%A0%EB%AF%B8_(1984%EB%85%84)"
+      "title": "조덕배",
+      "description": "",
+      "views": 3294,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EB%8D%95%EB%B0%B0"
     },
     {
       "rank": 8,
-      "title": "장나라",
-      "description": "대한민국의 배우, 가수",
-      "views": 2335,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%82%98%EB%9D%BC"
+      "title": "크리스마스",
+      "description": "서력 기준으로 기독교에서 비롯된, 12월 25일을 기리는 휴일",
+      "views": 3120,
+      "url": "https://ko.wikipedia.org/wiki/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4"
     },
     {
       "rank": 9,
-      "title": "임을 위한 행진곡",
+      "title": "윤한",
       "description": "",
-      "views": 2069,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9E%84%EC%9D%84_%EC%9C%84%ED%95%9C_%ED%96%89%EC%A7%84%EA%B3%A1"
+      "views": 2768,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9C%A4%ED%95%9C"
     },
     {
       "rank": 10,
-      "title": "클린트 이스트우드",
-      "description": "미국의 배우 (1930–2026)",
-      "views": 1944,
-      "url": "https://ko.wikipedia.org/wiki/%ED%81%B4%EB%A6%B0%ED%8A%B8_%EC%9D%B4%EC%8A%A4%ED%8A%B8%EC%9A%B0%EB%93%9C"
+      "title": "배현진",
+      "description": "국민의힘 국회의원",
+      "views": 2452,
+      "url": "https://ko.wikipedia.org/wiki/%EB%B0%B0%ED%98%84%EC%A7%84"
     }
   ],
   "image": {
-    "title": "File:Saint Mary of the Assumption Parish (Springboro, Ohio) - stained-glass, Adoration by the Shepherds detail 2.jpg",
-    "description": "The studio of F.X. Zettler created this stained-glass window depicting the Adoration of the Shepherds. It is installed in a Springboro, Ohio church building. Today is Christmas.",
-    "artist": "Nheyob",
-    "license": "CC BY 4.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Saint_Mary_of_the_Assumption_Parish_(Springboro,_Ohio)_-_stained-glass,_Adoration_by_the_Shepherds_detail_2.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg/960px-Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "title": "File:021 Wild Baby Alpine Ibex Creux du Van Photo by Giles Laurent.jpg",
+    "description": "Baby wild alpine ibex at Creux du Van with snow",
+    "artist": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "file_page": "https://commons.wikimedia.org/wiki/File:021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg/960px-021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "12월 17일, 대한민국의 민간 항공사인 아시아나항공이 대한항공에 인수, 합병되었다.",
