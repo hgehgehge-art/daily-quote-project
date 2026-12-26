@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-26",
-  "fetched_at": "2026-12-26T05:27:52+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/26",
+  "date": "2026-12-27",
+  "fetched_at": "2026-12-27T04:19:38+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/27",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-12-24",
+  "mostread_date": "2026-12-25",
   "mostread": [
     {
       "rank": 1,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 14942,
+      "views": 12421,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 2,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 10758,
+      "views": 9836,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 3,
-      "title": "5·18 광주 민주화 운동",
-      "description": "1980년 대한민국 전라남도 광주와 주변 지역에서 발생한 민주화 운동",
-      "views": 7734,
-      "url": "https://ko.wikipedia.org/wiki/5%C2%B718_%EA%B4%91%EC%A3%BC_%EB%AF%BC%EC%A3%BC%ED%99%94_%EC%9A%B4%EB%8F%99"
-    },
-    {
-      "rank": 4,
       "title": "조희대",
       "description": "대한민국 제17대 대법원장",
-      "views": 6698,
+      "views": 4742,
       "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
     },
     {
-      "rank": 5,
-      "title": "용경빈",
-      "description": "",
-      "views": 3743,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9A%A9%EA%B2%BD%EB%B9%88"
+      "rank": 4,
+      "title": "솔비",
+      "description": "대한민국의 가수이자 화가",
+      "views": 4283,
+      "url": "https://ko.wikipedia.org/wiki/%EC%86%94%EB%B9%84"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "title": "한국교육방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 3348,
+      "views": 3780,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
-      "rank": 7,
-      "title": "조덕배",
-      "description": "",
-      "views": 3294,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EB%8D%95%EB%B0%B0"
+      "rank": 6,
+      "title": "장나라",
+      "description": "대한민국의 배우, 가수",
+      "views": 2653,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%82%98%EB%9D%BC"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "title": "크리스마스",
       "description": "서력 기준으로 기독교에서 비롯된, 12월 25일을 기리는 휴일",
-      "views": 3120,
+      "views": 2559,
       "url": "https://ko.wikipedia.org/wiki/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4"
     },
     {
+      "rank": 8,
+      "title": "5·18 광주 민주화 운동",
+      "description": "1980년 대한민국 전라남도 광주와 주변 지역에서 발생한 민주화 운동",
+      "views": 2288,
+      "url": "https://ko.wikipedia.org/wiki/5%C2%B718_%EA%B4%91%EC%A3%BC_%EB%AF%BC%EC%A3%BC%ED%99%94_%EC%9A%B4%EB%8F%99"
+    },
+    {
       "rank": 9,
-      "title": "윤한",
-      "description": "",
-      "views": 2768,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9C%A4%ED%95%9C"
+      "title": "이태성",
+      "description": "대한민국의 배우",
+      "views": 2058,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%83%9C%EC%84%B1"
     },
     {
       "rank": 10,
-      "title": "배현진",
-      "description": "국민의힘 국회의원",
-      "views": 2452,
-      "url": "https://ko.wikipedia.org/wiki/%EB%B0%B0%ED%98%84%EC%A7%84"
+      "title": "리사 (태국의 가수)",
+      "description": "태국의 여자 가수, 래퍼",
+      "views": 1787,
+      "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%82%AC_(%ED%83%9C%EA%B5%AD%EC%9D%98_%EA%B0%80%EC%88%98)"
     }
   ],
   "image": {
-    "title": "File:021 Wild Baby Alpine Ibex Creux du Van Photo by Giles Laurent.jpg",
-    "description": "Baby wild alpine ibex at Creux du Van with snow",
-    "artist": "Giles Laurent",
-    "license": "CC BY-SA 4.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg/960px-021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "title": "File:A Meat Stall with the Holy Family Giving Alms - Pieter Aertsen - Google Cultural Institute.jpg",
+    "description": "A Meat Stall with the Holy Family Giving Alms (The Butcher’s Stall) by Pieter Aertsen (1551). The background depicts the Holy Family distributing alms on their journey to Egypt to escape from Herod's harassment. Various foods in the foreground are spread out in front of the viewer. Today is the Feast of the Holy Family.",
+    "artist": "Pieter Aertsen",
+    "license": "Public domain",
+    "file_page": "https://commons.wikimedia.org/wiki/File:A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg/960px-A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "12월 17일, 대한민국의 민간 항공사인 아시아나항공이 대한항공에 인수, 합병되었다.",
