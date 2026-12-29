@@ -1,94 +1,94 @@
 {
-  "date": "2026-12-28",
-  "fetched_at": "2026-12-28T04:30:54+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/28",
+  "date": "2026-12-29",
+  "fetched_at": "2026-12-29T09:07:42+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/29",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-12-26",
+  "mostread_date": "2026-12-27",
   "mostread": [
     {
       "rank": 1,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 12041,
+      "views": 12757,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 2,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 9447,
+      "views": 10223,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 3,
-      "title": "장나라",
-      "description": "대한민국의 배우, 가수",
-      "views": 5174,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%82%98%EB%9D%BC"
-    },
-    {
-      "rank": 4,
-      "title": "조수미",
-      "description": "대한민국의 소프라노 성악가",
-      "views": 4855,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%EC%88%98%EB%AF%B8"
-    },
-    {
-      "rank": 5,
       "title": "강소라",
       "description": "대한민국의 배우",
-      "views": 4277,
+      "views": 5133,
       "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EC%86%8C%EB%9D%BC"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "한국교육방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 4092,
+      "views": 3857,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "조희대",
       "description": "대한민국 제17대 대법원장",
-      "views": 3268,
+      "views": 3683,
       "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "title": "장나라",
+      "description": "대한민국의 배우, 가수",
+      "views": 3196,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%82%98%EB%9D%BC"
+    },
+    {
+      "rank": 7,
       "title": "리사 (태국의 가수)",
       "description": "태국의 여자 가수, 래퍼",
-      "views": 3262,
+      "views": 2933,
       "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%82%AC_(%ED%83%9C%EA%B5%AD%EC%9D%98_%EA%B0%80%EC%88%98)"
     },
     {
+      "rank": 8,
+      "title": "곽상언",
+      "description": "대한민국의 변호사, 국회의원",
+      "views": 2351,
+      "url": "https://ko.wikipedia.org/wiki/%EA%B3%BD%EC%83%81%EC%96%B8"
+    },
+    {
       "rank": 9,
-      "title": "윤한",
-      "description": "",
-      "views": 2800,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9C%A4%ED%95%9C"
+      "title": "5·18 광주 민주화 운동",
+      "description": "1980년 대한민국 전라남도 광주와 주변 지역에서 발생한 민주화 운동",
+      "views": 1979,
+      "url": "https://ko.wikipedia.org/wiki/5%C2%B718_%EA%B4%91%EC%A3%BC_%EB%AF%BC%EC%A3%BC%ED%99%94_%EC%9A%B4%EB%8F%99"
     },
     {
       "rank": 10,
-      "title": "공유 (배우)",
-      "description": "대한민국의 배우",
-      "views": 2429,
-      "url": "https://ko.wikipedia.org/wiki/%EA%B3%B5%EC%9C%A0_(%EB%B0%B0%EC%9A%B0)"
+      "title": "대한민국",
+      "description": "동아시아의 국가",
+      "views": 1955,
+      "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
     }
   ],
   "image": {
-    "title": "File:SnowyOwlAmericanBlackDuck.jpg",
-    "description": "A Snowy Owl carries its kill, an American Black Duck, in \"the pool\" in Biddeford Pool, ME.",
-    "artist": "Chuck Homler d/b/a Focus On Wildlife",
-    "license": "CC BY-SA 3.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/SnowyOwlAmericanBlackDuck.jpg/960px-SnowyOwlAmericanBlackDuck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "title": "File:Palenis December 2021-1.jpg",
+    "description": "Flower and leaves of Pallenis maritima",
+    "artist": "Alvesgaspar",
+    "license": "CC BY-SA 4.0",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Palenis_December_2021-1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Palenis_December_2021-1.jpg/960px-Palenis_December_2021-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
+    "12월 28일, 미국이 쿠바 아바나에 공습을 개시했다.",
+    "12월 23일, 가이아나의 캐서린 폴라드 (사진)가 안전보장이사회의 교착 상태에 이어 유엔 사무총장 대행으로 임명되었다.",
     "12월 17일, 대한민국의 민간 항공사인 아시아나항공이 대한항공에 인수, 합병되었다.",
-    "12월 10일, 대한민국 국회가 조희대(사진) 대법원장에 대한 탄핵소추안을 가결했다.",
-    "11월 29일, 스페인 총선에서 알베르토 누녜스 페이호가 이끄는 국민당이 스페인 의회에서 최다 의석을 차지했다.",
-    "11월 17일, 대한민국 태안군 근흥면 서격열비도 인근에서 해광호 침몰 사고가 발생하였다.",
-    "11월 12일, 엔비디아 최고경영자 젠슨 황이 중국 스파이의 포섭 대상이 되었다는 의혹과 불륜설이 제기되는 가운데 사임하였다."
+    "12월 10일, 베냐민 네타냐후 전 총리의 지지를 받는 이스라엘 극우 및 우파 시위대가 가디 아이젠코트 신임 총리가 이끄는 새 연립정부의 퇴진을 요구하며 격렬한 반정부 시위를 벌였다.",
+    "12월 10일, 대한민국 국회가 조희대 대법원장에 대한 탄핵소추안을 가결했다."
   ]
 }
