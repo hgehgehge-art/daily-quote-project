@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-29",
-  "fetched_at": "2026-12-29T09:07:42+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/29",
+  "date": "2026-12-30",
+  "fetched_at": "2026-12-30T06:46:22+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/30",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-12-27",
+  "mostread_date": "2026-12-28",
   "mostread": [
     {
       "rank": 1,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 12757,
+      "views": 13383,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 2,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 10223,
+      "views": 9959,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 3,
-      "title": "강소라",
-      "description": "대한민국의 배우",
-      "views": 5133,
-      "url": "https://ko.wikipedia.org/wiki/%EA%B0%95%EC%86%8C%EB%9D%BC"
+      "title": "쿠바",
+      "description": "카리브해의 국가",
+      "views": 5872,
+      "url": "https://ko.wikipedia.org/wiki/%EC%BF%A0%EB%B0%94"
     },
     {
       "rank": 4,
       "title": "한국교육방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 3857,
+      "views": 3732,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 5,
       "title": "조희대",
       "description": "대한민국 제17대 대법원장",
-      "views": 3683,
+      "views": 3091,
       "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
     },
     {
       "rank": 6,
-      "title": "장나라",
-      "description": "대한민국의 배우, 가수",
-      "views": 3196,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%82%98%EB%9D%BC"
-    },
-    {
-      "rank": 7,
-      "title": "리사 (태국의 가수)",
-      "description": "태국의 여자 가수, 래퍼",
-      "views": 2933,
-      "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%82%AC_(%ED%83%9C%EA%B5%AD%EC%9D%98_%EA%B0%80%EC%88%98)"
-    },
-    {
-      "rank": 8,
-      "title": "곽상언",
-      "description": "대한민국의 변호사, 국회의원",
-      "views": 2351,
-      "url": "https://ko.wikipedia.org/wiki/%EA%B3%BD%EC%83%81%EC%96%B8"
-    },
-    {
-      "rank": 9,
       "title": "5·18 광주 민주화 운동",
       "description": "1980년 대한민국 전라남도 광주와 주변 지역에서 발생한 민주화 운동",
-      "views": 1979,
+      "views": 2542,
       "url": "https://ko.wikipedia.org/wiki/5%C2%B718_%EA%B4%91%EC%A3%BC_%EB%AF%BC%EC%A3%BC%ED%99%94_%EC%9A%B4%EB%8F%99"
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "title": "고현준",
+      "description": "",
+      "views": 2526,
+      "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%ED%98%84%EC%A4%80"
+    },
+    {
+      "rank": 8,
       "title": "대한민국",
       "description": "동아시아의 국가",
-      "views": 1955,
+      "views": 2221,
       "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
+    },
+    {
+      "rank": 9,
+      "title": "장나라",
+      "description": "대한민국의 배우, 가수",
+      "views": 2108,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%82%98%EB%9D%BC"
+    },
+    {
+      "rank": 10,
+      "title": "리사 (태국의 가수)",
+      "description": "태국의 여자 가수, 래퍼",
+      "views": 1805,
+      "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%82%AC_(%ED%83%9C%EA%B5%AD%EC%9D%98_%EA%B0%80%EC%88%98)"
     }
   ],
   "image": {
-    "title": "File:Palenis December 2021-1.jpg",
-    "description": "Flower and leaves of Pallenis maritima",
-    "artist": "Alvesgaspar",
+    "title": "File:Vitoria - Parque de Olárizu - Niebla y cencellada -BT- 01.jpg",
+    "description": "Hoar frost on a foggy morning at Olarizu Park. Vitoria-Gasteiz, Basque Country, Spain",
+    "artist": "Basotxerri",
     "license": "CC BY-SA 4.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Palenis_December_2021-1.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Palenis_December_2021-1.jpg/960px-Palenis_December_2021-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "file_page": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg/960px-Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "12월 28일, 미국이 쿠바 아바나에 공습을 개시했다.",
