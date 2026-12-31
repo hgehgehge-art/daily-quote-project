@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-31",
-  "fetched_at": "2026-12-31T08:48:34+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2026/12/31",
+  "date": "2027-01-01",
+  "fetched_at": "2027-01-01T06:15:49+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2027/01/01",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-12-29",
+  "mostread_date": "2026-12-30",
   "mostread": [
     {
       "rank": 1,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 14521,
+      "views": 15306,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 2,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 8296,
+      "views": 9061,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 3,
-      "title": "쿠바",
-      "description": "카리브해의 국가",
-      "views": 4022,
-      "url": "https://ko.wikipedia.org/wiki/%EC%BF%A0%EB%B0%94"
-    },
-    {
-      "rank": 4,
       "title": "한국교육방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 3573,
+      "views": 3633,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
-      "rank": 5,
-      "title": "조희대",
-      "description": "대한민국 제17대 대법원장",
-      "views": 3017,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
-    },
-    {
-      "rank": 6,
-      "title": "정대선 (기업인)",
-      "description": "대한민국의 기업인",
-      "views": 2849,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EB%8C%80%EC%84%A0_(%EA%B8%B0%EC%97%85%EC%9D%B8)"
-    },
-    {
-      "rank": 7,
-      "title": "김진수 (축구 선수)",
-      "description": "대한민국의 축구 선수",
-      "views": 2626,
-      "url": "https://ko.wikipedia.org/wiki/%EA%B9%80%EC%A7%84%EC%88%98_(%EC%B6%95%EA%B5%AC_%EC%84%A0%EC%88%98)"
-    },
-    {
-      "rank": 8,
-      "title": "대한민국",
-      "description": "동아시아의 국가",
-      "views": 2004,
-      "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
-    },
-    {
-      "rank": 9,
+      "rank": 4,
       "title": "5·18 광주 민주화 운동",
       "description": "1980년 대한민국 전라남도 광주와 주변 지역에서 발생한 민주화 운동",
-      "views": 1863,
+      "views": 2944,
       "url": "https://ko.wikipedia.org/wiki/5%C2%B718_%EA%B4%91%EC%A3%BC_%EB%AF%BC%EC%A3%BC%ED%99%94_%EC%9A%B4%EB%8F%99"
     },
     {
+      "rank": 5,
+      "title": "대한민국",
+      "description": "동아시아의 국가",
+      "views": 2092,
+      "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
+    },
+    {
+      "rank": 6,
+      "title": "이지요",
+      "description": "",
+      "views": 1883,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%A7%80%EC%9A%94"
+    },
+    {
+      "rank": 7,
+      "title": "조희대",
+      "description": "대한민국 제17대 대법원장",
+      "views": 1810,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
+    },
+    {
+      "rank": 8,
+      "title": "정대선 (기업인)",
+      "description": "대한민국의 기업인",
+      "views": 1772,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EB%8C%80%EC%84%A0_(%EA%B8%B0%EC%97%85%EC%9D%B8)"
+    },
+    {
+      "rank": 9,
+      "title": "가인",
+      "description": "걸 그룹 브라운 아이드 걸스의 리드보컬, 리드댄서",
+      "views": 1703,
+      "url": "https://ko.wikipedia.org/wiki/%EA%B0%80%EC%9D%B8"
+    },
+    {
       "rank": 10,
-      "title": "장나라",
-      "description": "대한민국의 배우, 가수",
-      "views": 1671,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%82%98%EB%9D%BC"
+      "title": "서울특별시",
+      "description": "대한민국의 수도",
+      "views": 1644,
+      "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C"
     }
   ],
   "image": {
-    "title": "File:Snowflake (lumehelves).jpg",
-    "description": "Photo of a snowflake. The imaging uses microscope and focus stacking.",
-    "artist": "Janek Lass",
-    "license": "CC BY 4.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Snowflake_%28lumehelves%29.jpg/960px-Snowflake_%28lumehelves%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "title": "File:Porto Covo January 2014-10a.jpg",
+    "description": "Surf and foam in a stormy sea at Porto Covo, Portugal",
+    "artist": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Porto_Covo_January_2014-10a.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Porto_Covo_January_2014-10a.jpg/960px-Porto_Covo_January_2014-10a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
-    "12월 28일, 미국이 쿠바 아바나에 공습을 개시했다.",
+    "12월 28일, 미국이 쿠바에 공습을 개시했다.",
     "12월 23일, 가이아나의 캐서린 폴라드 (사진)가 안전보장이사회의 교착 상태에 이어 유엔 사무총장 대행으로 임명되었다.",
     "12월 17일, 대한민국의 민간 항공사인 아시아나항공이 대한항공에 인수, 합병되었다.",
     "12월 10일, 베냐민 네타냐후 전 총리의 지지를 받는 이스라엘 극우 및 우파 시위대가 가디 아이젠코트 신임 총리가 이끄는 새 연립정부의 퇴진을 요구하며 격렬한 반정부 시위를 벌였다.",
