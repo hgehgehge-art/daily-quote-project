@@ -1,88 +1,88 @@
 {
-  "date": "2027-01-01",
-  "fetched_at": "2027-01-01T06:15:49+09:00",
-  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2027/01/01",
+  "date": "2027-01-02",
+  "fetched_at": "2027-01-02T06:38:50+09:00",
+  "source": "https://api.wikimedia.org/feed/v1/wikipedia/ko/featured/2027/01/02",
   "attribution": "위키백과(ko.wikipedia.org) · 텍스트 CC BY-SA 4.0 · 사진은 image.license 참고",
-  "mostread_date": "2026-12-30",
+  "mostread_date": "2026-12-31",
   "mostread": [
     {
       "rank": 1,
       "title": "문화방송",
       "description": "대한민국의 지상파 방송사",
-      "views": 15306,
+      "views": 13802,
       "url": "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B0%A9%EC%86%A1"
     },
     {
       "rank": 2,
       "title": "한국방송공사",
       "description": "대한민국의 지상파 방송사",
-      "views": 9061,
+      "views": 9634,
       "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 3,
-      "title": "한국교육방송공사",
-      "description": "대한민국의 지상파 방송사",
-      "views": 3633,
-      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
-    },
-    {
-      "rank": 4,
       "title": "5·18 광주 민주화 운동",
       "description": "1980년 대한민국 전라남도 광주와 주변 지역에서 발생한 민주화 운동",
-      "views": 2944,
+      "views": 5874,
       "url": "https://ko.wikipedia.org/wiki/5%C2%B718_%EA%B4%91%EC%A3%BC_%EB%AF%BC%EC%A3%BC%ED%99%94_%EC%9A%B4%EB%8F%99"
     },
     {
+      "rank": 4,
+      "title": "한혜진 (가수)",
+      "description": "대한민국의 가수",
+      "views": 4307,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%ED%98%9C%EC%A7%84_(%EA%B0%80%EC%88%98)"
+    },
+    {
       "rank": 5,
-      "title": "대한민국",
-      "description": "동아시아의 국가",
-      "views": 2092,
-      "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
+      "title": "장나라",
+      "description": "대한민국의 배우, 가수",
+      "views": 3990,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9E%A5%EB%82%98%EB%9D%BC"
     },
     {
       "rank": 6,
-      "title": "이지요",
-      "description": "",
-      "views": 1883,
-      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%A7%80%EC%9A%94"
+      "title": "한국교육방송공사",
+      "description": "대한민국의 지상파 방송사",
+      "views": 3694,
+      "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC"
     },
     {
       "rank": 7,
-      "title": "조희대",
-      "description": "대한민국 제17대 대법원장",
-      "views": 1810,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A1%B0%ED%9D%AC%EB%8C%80"
+      "title": "이진희 (배우)",
+      "description": "대한민국의 배우",
+      "views": 3451,
+      "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%A7%84%ED%9D%AC_(%EB%B0%B0%EC%9A%B0)"
     },
     {
       "rank": 8,
-      "title": "정대선 (기업인)",
-      "description": "대한민국의 기업인",
-      "views": 1772,
-      "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EB%8C%80%EC%84%A0_(%EA%B8%B0%EC%97%85%EC%9D%B8)"
+      "title": "정미",
+      "description": "육십간지 중 44번째",
+      "views": 2620,
+      "url": "https://ko.wikipedia.org/wiki/%EC%A0%95%EB%AF%B8"
     },
     {
       "rank": 9,
-      "title": "가인",
-      "description": "걸 그룹 브라운 아이드 걸스의 리드보컬, 리드댄서",
-      "views": 1703,
-      "url": "https://ko.wikipedia.org/wiki/%EA%B0%80%EC%9D%B8"
+      "title": "안세호",
+      "description": "대한민국의 배우",
+      "views": 2524,
+      "url": "https://ko.wikipedia.org/wiki/%EC%95%88%EC%84%B8%ED%98%B8"
     },
     {
       "rank": 10,
-      "title": "서울특별시",
-      "description": "대한민국의 수도",
-      "views": 1644,
-      "url": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C"
+      "title": "대한민국",
+      "description": "동아시아의 국가",
+      "views": 2356,
+      "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
     }
   ],
   "image": {
-    "title": "File:Porto Covo January 2014-10a.jpg",
-    "description": "Surf and foam in a stormy sea at Porto Covo, Portugal",
-    "artist": "Alvesgaspar",
-    "license": "CC BY-SA 3.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Porto_Covo_January_2014-10a.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Porto_Covo_January_2014-10a.jpg/960px-Porto_Covo_January_2014-10a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    "title": "File:Cooper's hawk in Prospect Park (22513).jpg",
+    "description": "Juvenile Cooper's hawk in Prospect Park, Brooklyn, New York",
+    "artist": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Cooper%27s_hawk_in_Prospect_Park_(22513).jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Cooper%27s_hawk_in_Prospect_Park_%2822513%29.jpg/960px-Cooper%27s_hawk_in_Prospect_Park_%2822513%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
   },
   "news": [
     "12월 28일, 미국이 쿠바에 공습을 개시했다.",
